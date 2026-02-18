@@ -1,0 +1,54 @@
+{
+    "nav": {
+        "home": "Головна",
+        "gallery": "Галерея",
+        "about": "Про нас",
+        "contact": "Контакти"
+    },
+    "categories": {
+        "all": "Всі",
+        "wardrobe-sliding": "Шафи-купе",
+        "wardrobe-built-in": "Вбудовані шафи",
+        "closet": "Гардеробні",
+        "kitchen": "Кухні"
+    },
+    "contact": {
+        "title": "Зв'яжіться з нами",
+        "name": "Ім'я",
+        "namePlaceholder": "Введіть ваше ім'я",
+        "email": "Email",
+        "emailPlaceholder": "vash@email.ua",
+        "phone": "Телефон",
+        "phonePlaceholder": "+48 123 456 789",
+        "message": "Повідомлення",
+        "messagePlaceholder": "Опишіть ваш проект або поставте питання...",
+        "send": "Надіслати",
+        "sending": "Надсилання...",
+        "success": "Дякуємо! Повідомлення надіслано.",
+        "error": "Сталася помилка. Спробуйте ще раз.",
+        "companyInfo": "Контактна інформація",
+        "phoneLabel": "Телефон",
+        "emailLabel": "Email",
+        "addressLabel": "Адреса"
+    },
+    "gallery": {
+        "title": "Наші роботи",
+        "viewAll": "Дивитися всі",
+        "materials": "Матеріали",
+        "date": "Дата реалізації"
+    },
+    "about": {
+        "mission": "Наша місія",
+        "history": "Історія",
+        "contactDetails": "Контактні дані",
+        "companyName": "Назва",
+        "phone": "Телефон",
+        "email": "Email",
+        "address": "Адреса"
+    },
+    "footer": {
+        "menu": "Меню",
+        "contact": "Контакти",
+        "rights": "Всі права захищені"
+    }
+}

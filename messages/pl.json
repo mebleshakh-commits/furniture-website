@@ -1,0 +1,54 @@
+{
+    "nav": {
+        "home": "Strona główna",
+        "gallery": "Galeria",
+        "about": "O nas",
+        "contact": "Kontakt"
+    },
+    "categories": {
+        "all": "Wszystkie",
+        "wardrobe-sliding": "Szafy przesuwne",
+        "wardrobe-built-in": "Szafy zabudowane",
+        "closet": "Garderoby",
+        "kitchen": "Kuchnie"
+    },
+    "contact": {
+        "title": "Skontaktuj się z nami",
+        "name": "Imię",
+        "namePlaceholder": "Wpisz swoje imię",
+        "email": "Email",
+        "emailPlaceholder": "twoj@email.pl",
+        "phone": "Telefon",
+        "phonePlaceholder": "+48 123 456 789",
+        "message": "Wiadomość",
+        "messagePlaceholder": "Opisz swój projekt lub zadaj pytanie...",
+        "send": "Wyślij",
+        "sending": "Wysyłanie...",
+        "success": "Dziękujemy! Wiadomość została wysłana.",
+        "error": "Wystąpił błąd. Spróbuj ponownie.",
+        "companyInfo": "Dane kontaktowe",
+        "phoneLabel": "Telefon",
+        "emailLabel": "Email",
+        "addressLabel": "Adres"
+    },
+    "gallery": {
+        "title": "Nasze realizacje",
+        "viewAll": "Zobacz wszystkie",
+        "materials": "Materiały",
+        "date": "Data realizacji"
+    },
+    "about": {
+        "mission": "Nasza misja",
+        "history": "Historia",
+        "contactDetails": "Dane kontaktowe",
+        "companyName": "Nazwa",
+        "phone": "Telefon",
+        "email": "Email",
+        "address": "Adres"
+    },
+    "footer": {
+        "menu": "Menu",
+        "contact": "Kontakt",
+        "rights": "Wszelkie prawa zastrzeżone"
+    }
+}

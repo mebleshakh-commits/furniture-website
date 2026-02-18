@@ -1,0 +1,112 @@
+{
+    "company": {
+        "name": "Premium Meble",
+        "phone": "+48 123 456 789",
+        "email": "kontakt@premiummeble.pl",
+        "address": {
+            "pl": "ul. Przykładowa 123, 00-000 Warszawa, Polska",
+            "ru": "ул. Примерная 123, 00-000 Варшава, Польша",
+            "uk": "вул. Прикладна 123, 00-000 Варшава, Польща"
+        }
+    },
+    "home": {
+        "hero": {
+            "title": {
+                "pl": "Meble na wymiar",
+                "ru": "Мебель на заказ",
+                "uk": "Меблі на замовлення"
+            },
+            "subtitle": {
+                "pl": "Tworzymy wyjątkowe rozwiązania dla Twojego wnętrza",
+                "ru": "Создаём уникальные решения для вашего интерьера",
+                "uk": "Створюємо унікальні рішення для вашого інтер'єру"
+            }
+        },
+        "about": {
+            "title": {
+                "pl": "O nas",
+                "ru": "О нас",
+                "uk": "Про нас"
+            },
+            "text": {
+                "pl": "Jesteśmy firmą specjalizującą się w produkcji mebli na wymiar. Z pasją tworzymy funkcjonalne i estetyczne rozwiązania, które idealnie wpasowują się w każde wnętrze. Nasze doświadczenie i profesjonalizm gwarantują najwyższą jakość wykonania.",
+                "ru": "Мы компания, специализирующаяся на производстве мебели на заказ. С увлечением создаём функциональные и эстетичные решения, которые идеально вписываются в любой интерьер. Наш опыт и профессионализм гарантируют высочайшее качество исполнения.",
+                "uk": "Ми компанія, що спеціалізується на виробництві меблів на замовлення. З захопленням створюємо функціональні та естетичні рішення, які ідеально вписуються в будь-який інтер'єр. Наш досвід та професіоналізм гарантують найвищу якість виконання."
+            }
+        },
+        "process": {
+            "title": {
+                "pl": "Jak pracujemy",
+                "ru": "Как мы работаем",
+                "uk": "Як ми працюємо"
+            },
+            "steps": [
+                {
+                    "title": {
+                        "pl": "Konsultacja i pomiar",
+                        "ru": "Консультация и замер",
+                        "uk": "Консультація та замір"
+                    },
+                    "description": {
+                        "pl": "Spotykamy się, aby poznać Twoje potrzeby i wykonać precyzyjny pomiar",
+                        "ru": "Встречаемся, чтобы узнать ваши потребности и выполнить точный замер",
+                        "uk": "Зустрічаємось, щоб дізнатися ваші потреби та виконати точний замір"
+                    }
+                },
+                {
+                    "title": {
+                        "pl": "Projekt i wycena",
+                        "ru": "Проект и расчёт",
+                        "uk": "Проект та розрахунок"
+                    },
+                    "description": {
+                        "pl": "Przygotowujemy projekt 3D i szczegółową wycenę",
+                        "ru": "Готовим 3D-проект и детальную смету",
+                        "uk": "Готуємо 3D-проект та детальну кошторис"
+                    }
+                },
+                {
+                    "title": {
+                        "pl": "Produkcja",
+                        "ru": "Производство",
+                        "uk": "Виробництво"
+                    },
+                    "description": {
+                        "pl": "Realizujemy zamówienie z najwyższą starannością",
+                        "ru": "Выполняем заказ с максимальной тщательностью",
+                        "uk": "Виконуємо замовлення з максимальною ретельністю"
+                    }
+                },
+                {
+                    "title": {
+                        "pl": "Dostawa i montaż",
+                        "ru": "Доставка и монтаж",
+                        "uk": "Доставка та монтаж"
+                    },
+                    "description": {
+                        "pl": "Dostarczamy i montujemy meble w Twoim domu",
+                        "ru": "Доставляем и устанавливаем мебель в вашем доме",
+                        "uk": "Доставляємо та встановлюємо меблі у вашому домі"
+                    }
+                }
+            ]
+        }
+    },
+    "about": {
+        "title": {
+            "pl": "O firmie",
+            "ru": "О компании",
+            "uk": "Про компанію"
+        },
+        "mission": {
+            "pl": "Naszą misją jest tworzenie mebli najwyższej jakości, które łączą funkcjonalność z estetyką i trwałością.",
+            "ru": "Наша миссия - создание мебели высочайшего качества, сочетающей функциональность, эстетику и долговечность.",
+            "uk": "Наша місія - створення меблів найвищої якості, що поєднують функціональність, естетику та довговічність."
+        },
+        "history": {
+            "pl": "Od 2010 roku realizujemy projekty mebli na wymiar dla klientów w całej Polsce. Nasze doświadczenie i profesjonalizm pozwalają nam sprostać nawet najbardziej wymagającym oczekiwaniom.",
+            "ru": "С 2010 года мы реализуем проекты мебели на заказ для клиентов по всей Польше. Наш опыт и профессионализм позволяют нам соответствовать даже самым высоким ожиданиям.",
+            "uk": "З 2010 року ми реалізуємо проекти меблів на замовлення для клієнтів по всій Польщі. Наш досвід та професіоналізм дозволяють нам відповідати навіть найвищим очікуванням."
+        }
+    }
+}

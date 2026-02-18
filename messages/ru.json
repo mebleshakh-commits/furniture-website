@@ -1,0 +1,54 @@
+{
+    "nav": {
+        "home": "Главная",
+        "gallery": "Галерея",
+        "about": "О нас",
+        "contact": "Контакты"
+    },
+    "categories": {
+        "all": "Все",
+        "wardrobe-sliding": "Шкафы-купе",
+        "wardrobe-built-in": "Встроенные шкафы",
+        "closet": "Гардеробные",
+        "kitchen": "Кухни"
+    },
+    "contact": {
+        "title": "Свяжитесь с нами",
+        "name": "Имя",
+        "namePlaceholder": "Введите ваше имя",
+        "email": "Email",
+        "emailPlaceholder": "vash@email.ru",
+        "phone": "Телефон",
+        "phonePlaceholder": "+48 123 456 789",
+        "message": "Сообщение",
+        "messagePlaceholder": "Опишите ваш проект или задайте вопрос...",
+        "send": "Отправить",
+        "sending": "Отправка...",
+        "success": "Спасибо! Сообщение отправлено.",
+        "error": "Произошла ошибка. Попробуйте снова.",
+        "companyInfo": "Контактная информация",
+        "phoneLabel": "Телефон",
+        "emailLabel": "Email",
+        "addressLabel": "Адрес"
+    },
+    "gallery": {
+        "title": "Наши работы",
+        "viewAll": "Смотреть все",
+        "materials": "Материалы",
+        "date": "Дата реализации"
+    },
+    "about": {
+        "mission": "Наша миссия",
+        "history": "История",
+        "contactDetails": "Контактные данные",
+        "companyName": "Название",
+        "phone": "Телефон",
+        "email": "Email",
+        "address": "Адрес"
+    },
+    "footer": {
+        "menu": "Меню",
+        "contact": "Контакты",
+        "rights": "Все права защищены"
+    }
+}

@@ -1,0 +1,68 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "category": "wardrobe-sliding",
+      "title": {
+        "pl": "Szafa przesuwna w sypialni",
+        "ru": "Шкаф-купе в спальне",
+        "uk": "Шафа-купе в спальні"
+      },
+      "description": {
+        "pl": "Nowoczesna szafa przesuwna z lustrzanymi drzwiami i wewnętrznym oświetleniem LED",
+        "ru": "Современный шкаф-купе с зеркальными дверями и внутренней LED-подсветкой",
+        "uk": "Сучасна шафа-купе з дзеркальними дверима та внутрішнім LED-підсвічуванням"
+      },
+      "materials": "MDF, lustro, LED",
+      "date": "2024-01",
+      "images": [
+        "/images/gallery/project1/1.jpg",
+        "/images/gallery/project1/2.jpg",
+        "/images/gallery/project1/3.jpg"
+      ]
+    },
+    {
+      "id": "2",
+      "category": "wardrobe-built-in",
+      "title": {
+        "pl": "Zabudowa garderoby",
+        "ru": "Встроенная гардеробная",
+        "uk": "Вбудована гардеробна"
+      },
+      "description": {
+        "pl": "Funkcjonalna zabudowa garderoby z systemem szuflad i wieszaków",
+        "ru": "Функциональная встроенная гардеробная с системой ящиков и вешалок",
+        "uk": "Функціональна вбудована гардеробна з системою ящиків та вішалок"
+      },
+      "materials": "Płyta laminowana, akcesoria metalowe",
+      "date": "2024-02",
+      "images": [
+        "/images/gallery/project2/1.jpg",
+        "/images/gallery/project2/2.jpg",
+        "/images/gallery/project2/3.jpg",
+        "/images/gallery/project2/4.jpg"
+      ]
+    },
+    {
+      "id": "3",
+      "category": "closet",
+      "title": {
+        "pl": "Garderoba walk-in",
+        "ru": "Гардеробная комната",
+        "uk": "Гардеробна кімната"
+      },
+      "description": {
+        "pl": "Przestronna garderoba typu walk-in z oświetleniem i lustrem",
+        "ru": "Просторная гардеробная комната с освещением и зеркалом",
+        "uk": "Простора гардеробна кімната з освітленням та дзеркалом"
+      },
+      "materials": "Płyta laminowana, szkło, LED",
+      "date": "2024-03",
+      "images": [
+        "/images/gallery/project3/1.jpg",
+        "/images/gallery/project3/2.jpg",
+        "/images/gallery/project3/3.jpg"
+      ]
+    }
+  ]
+}
